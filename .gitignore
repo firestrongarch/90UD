@@ -1,3 +1,6 @@
+# 本地客户端目录（DFO.exe / Script.pvf / ImagePacks2，不入库）
+USDOF/
+
 __pycache__/
 *.pyc
 .venv/

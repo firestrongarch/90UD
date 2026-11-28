@@ -76,5 +76,14 @@ $gm = ".\gm_manager\构建输出"
 - **管理员**在 GM 桌面端填写实例的管理地址和管理令牌。启用 WinRM 运维时，通过 `USDOF_GM_WINRM_CREDENTIALS`、`USDOF_GM_WINRM_COMPUTER_NAME` 和 `USDOF_GM_DEPLOY_ROOT` 指定本地配置。
 - **组队中继**可在 [party_relay](party_relay) 目录通过 `go build .` 构建。按实例配置需要的监听与公开端点。
 
+## 文档
+
+- [AGENTS.md](AGENTS.md) — 协作、运维与关键约束
+- [客户端整包、安装与更新](docs/client-package.md)
+- [PVF 修改、校验与发布](docs/pvf.md)
+- [从 90JP 迁移的经验](docs/90jp-experience.md)
+
 > 仓库提供源码及构建入口。配套客户端、PVF、运行资源、实例数据库、证书私钥和管理令牌由搭建者单独准备。
+>
+> 当前测试客户端包约 16.46GB，解压后约 20.44GB；放置位置、哈希校验和登录器更新流程见上述客户端文档。
 
