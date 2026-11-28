@@ -8,6 +8,7 @@
 - [`docs/client-package.md`](docs/client-package.md)：客户端整包、安装、更新与发布。
 - [`docs/pvf.md`](docs/pvf.md)：PVF 修改、校验与发布。
 - [`docs/90jp-experience.md`](docs/90jp-experience.md)：从 90JP 迁移过来的经验与适用边界。
+- [`docs/清风1031/README.md`](docs/清风1031/README.md)：清风 85 级（1031）完整文档归档（已脱敏；PVF/更新机制与 90UD 不同）。
 
 ## 目录
 
