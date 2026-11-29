@@ -3,7 +3,7 @@
 本目录是 **清风-1031 / 85 级 DNF 服务端仓库**（[`firestrongarch/dnf`](https://github.com/firestrongarch/dnf)）的中文文档副本，复制到 90UD 仓库用于对照和复用经验。
 
 - 复制日期：2026-11-30
-- 源仓库最新文档提交：`4bae68e`（`docs: make bead/emblem drops three random items`）
+- 源仓库最新文档提交：`09fb0d8`（`docs: add otherverse boxes and 10x material yields`）
 - 敏感参数（数据库密码、GM 密码、ZeroTier 网络/虚拟 IP、HMAC 密钥）在公开版本中已脱敏或只保留占位符。
 
 ## 文件
